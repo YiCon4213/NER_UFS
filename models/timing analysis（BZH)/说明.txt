@@ -1,0 +1,11 @@
+H：用Hurst 只需改路径
+B&Z 用MannKendall 改路径 出两个结果
+
+B结果要去除异常值 setnull函数beta（-1，1）
+arcgis中栅格计算器操作两次 
+SetNull("beta_clip.tif"<=-1,"beta_clip.tif") d1
+SetNull("d1.tif">=1,"d1.tif")
+
+出现栅格不匹配，利用arcgis的栅格裁剪进行统一
+
+Mkanalysis 对图层进行叠加，并统计出每分类占比和每一城市占比
